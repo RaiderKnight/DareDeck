@@ -1,4 +1,4 @@
-# Dare Deck
+<img src="https://github.com/RaiderKnight/DareDeck/blob/main/DareDeck-logo.png" alt="logo" width="700">
 <p align="center"><b>Draw a card. Dare to do it!</b></p>
 
 **Dare Deck** is a party game for Windows that turns one screen into a deck of challenges. Gather your friends or family, draw a card, and see who dares.
@@ -9,6 +9,8 @@
 - **Stay in the game:** points, jokers, timers and a final ranking
 - **Look and sound:** flipping cards, sound cues, three themes
 - **Bilingual:** English and French
+
+<table><tr><td><img src="https://github.com/RaiderKnight/DareDeck/blob/main/IndexDareDeck.png" alt="logo" width="300" padding-right="10"><td><img src="https://github.com/RaiderKnight/DareDeck/blob/main/PrepareGameDD.png" alt="logo" width="300" margin-right="10"></td><td><img src="https://github.com/RaiderKnight/DareDeck/blob/main/DeckGameDD.png" alt="logo" width="300"></td></tr></table>
 
 ### Play
 Windows with .NET Framework 4.8. Run `DareDeck.exe` (2 to 20 players). See the [instruction manual](MANUAL.md).
